@@ -42,8 +42,18 @@ Highlights
 - Clean separation between data schema and business rules.
 - Ready for automatic API documentation with ``pdoc``.
 
+Quick example
+-------------
+Create the manager with default paths and calculate an annual balance::
+
+    from src.manager import Manager
+    from src.models import Parameters
+
+    manager = Manager(Parameters())
+    balance = manager.get_annual_balance(2024)
+
 Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
-
+Antoni Cieślak - zadanie 10
 """
